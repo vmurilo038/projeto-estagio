@@ -314,6 +314,8 @@ header {
 
     display: flex;
 
+    flex-direction: row;
+
     align-items: flex-start;
 
     justify-content: space-between;
@@ -321,7 +323,9 @@ header {
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
 
     transition: 0.2s;
+    
 }
+
 
 .card:hover {
     transform: translateY(-2px);
@@ -352,6 +356,10 @@ header {
     font-size: 12px;
 }
 
+.card-texto {
+    display: flex;
+    flex-direction: column;
+}
 
 /* ÍCONE DO CARD */
 
@@ -366,6 +374,7 @@ header {
     border-radius: 8px;
 
     background-color: #f0f4ff;
+
 }
 
 
@@ -421,6 +430,13 @@ header {
     border-bottom: 1px solid #eeeeee;
 }
 
+.atividade-recente{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 15px;
+}
+
 .atividade:last-child {
     border-bottom: none;
 }
@@ -463,73 +479,114 @@ header {
     gap: 10px;
 }
 
-.acoes a {
-    display: flex;
-
-    align-items: center;
-
-    gap: 12px;
-
-    padding: 13px;
-
-    border: 1px solid #e4e6e9;
-
-    border-radius: 8px;
-
-    text-decoration: none;
-
-    color: #17233d;
-
-    font-size: 13px;
-
-    transition: 0.2s;
-}
-
-.acoes a:hover {
-    background-color: #f5f6f8;
-}
-
-.acoes img {
-    width: 20px;
-    height: 20px;
-
-    object-fit: contain;
-}
-
 .acoes-rapidas {
     display: flex;
     flex-direction: column;
     gap: 10px;
-}
-
-.imagens{
-    width: 50px;
-    height: 50px;
-}
-
-.imagens:hover{
-    background-color: #7b8490;
-    transition: 0.2s;
-    border-radius: 10px;
-    padding: 5px;
-}
-
-.imagens {
-    transition: all 0.3s ease;
+    width: 100%;
 }
 
 .acoes-rapidas a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 13px;
+
     text-decoration: none;
     color: black;
 
+    border-radius: 8px;
+
+    transition: 0.3s;
 }
+
 .acoes-rapidas a:hover {
     background-color: #d1d6df;
-    transition: 0.3s;
-    padding: 10px;
-    border-radius: 10px;
+}
+
+    
+
+
+.atv-1:active {
+    opacity: 0.5;
+    transition: 0.2s;
+}
+
+.atv-2:active {
+    opacity: 0.5;
+    transition: 0.2s;
+}
+
+.atv-3:active {
+    opacity: 0.5;
+    transition: 0.2s;
+}
+
+.atv-4:active {
+    opacity: 0.5;
+    transition: 0.2s;
 }
 
 .acoes-rapidas a {
     transition: all 0.3s ease;
+}
+
+small {
+    font-size: 11px;
+    color: #7b8490;
+}
+
+.bolinha {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    background-color: #d8d8e2;
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: inline-block;
+}
+.atividade {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.bolinha {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    background-color: #d8d8e2;
+    border-radius: 50%;
+}
+
+.atividade p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.atividade small {
+    color: #7b8490;
+    font-size: 11px;
+}
+
+.imagens {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    width: 100%;
+    box-sizing: border-box;
+
+     border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.imagens:hover {
+    background-color: #7b8490;
 }
